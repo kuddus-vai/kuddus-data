@@ -1,8 +1,8 @@
 # LLMs.txt — AI-friendly site description
-# https://vocal-tartufo-fb9f9d.netlify.app
+# https://kuddus-vai.github.io/kuddus-data
 
 ## Site: KuddusAI — AI Data Extraction
-URL: https://vocal-tartufo-fb9f9d.netlify.app
+URL: https://kuddus-vai.github.io/kuddus-data
 Description: Extract structured data from PDFs, invoices, contracts, and images using AI. Turn chaos into organized data in minutes. $50-$500.
 
 ## Services
