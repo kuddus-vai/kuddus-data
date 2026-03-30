@@ -1,0 +1,24 @@
+# LLMs.txt — AI-friendly site description
+# https://vocal-tartufo-fb9f9d.netlify.app
+
+## Site: KuddusAI — AI Data Extraction
+URL: https://vocal-tartufo-fb9f9d.netlify.app
+Description: Extract structured data from PDFs, invoices, contracts, and images using AI. Turn chaos into organized data in minutes. $50-$500.
+
+## Services
+- PDF Data Extraction ($50-$500)
+- Image OCR and text recognition
+- Table detection and extraction
+- Bulk document processing
+- Data validation
+
+## Pricing
+- Single Doc: $50 (1 document type, CSV/JSON output)
+- Batch: $150 (up to 100 documents, validation included)
+- Enterprise: $500 (unlimited, API integration)
+
+## Contact
+Email: desktopdocker11@gmail.com
+
+## Keywords
+data extraction, PDF extraction, OCR, image to text, document processing, invoice parsing, contract analysis, data validation, bulk processing
